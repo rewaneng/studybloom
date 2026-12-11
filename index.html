@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBloom | Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>StudyBloom 🌸</h1>
+        <p>Your little space to organize your studies</p>
+    </header>
+
+<section class="tasks-section">
+
+    <h2>My Study Tasks 🌷</h2>
+
+    <div class="task-input">
+        <input 
+            type="text" 
+            id="taskInput" 
+            placeholder="Write your study task..."
+        >
+
+        <button id="addTaskBtn">Add Task +</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+</section>
+
+
+<section class="subjects-section">
+
+    <h2>My Subjects 📚</h2>
+
+    <div class="subject-input">
+        <input
+            type="text"
+            id="subjectInput"
+            placeholder="Enter subject name..."
+        >
+
+        <button id="addSubjectBtn">Add Subject +</button>
+    </div>
+
+    <div id="subjectsList" class="subjects-list"></div>
+
+</section>
+
+
+<section class="schedule-section">
+
+    <h2>My Study Schedule 📅</h2>
+
+    <div class="schedule-input">
+
+        <select id="scheduleSubject">
+            <option value="">Choose Subject</option>
+        </select>
+
+        <select id="scheduleDay">
+            <option value="">Choose Day</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+        </select>
+
+        <input type="time" id="scheduleTime">
+
+        <button id="addScheduleBtn">Add Schedule +</button>
+
+    </div>
+
+    <div id="scheduleList"></div>
+
+<section class="welcome">
+    <h2 id="welcomeMessage">Hello, Student! 💗</h2>
+    <p>Ready to make today productive?</p>
+</section>
+
+
+<section class="dashboard">
+
+    <div class="card">
+        <h3>My Subjects 📚</h3>
+        <p id="totalSubjects">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending Tasks 📝</h3>
+        <p id="pendingTasks">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed Tasks 🌸</h3>
+        <p id="completedTasks">0</p>
+    </div>
+
+</section>
+
+<section class="progress-section">
+
+    <h2>My Progress 💗</h2>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+
+    <p id="progressText">0% Completed</p>
+
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

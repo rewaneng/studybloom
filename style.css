@@ -1,0 +1,443 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF5F8;
+    color: #493746;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #D66B9B;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #927889;
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: #FCE4EF;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    color: #B94F81;
+    margin-bottom: 10px;
+}
+
+/* Dashboard */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(180, 100, 140, 0.08);
+}
+
+.card h3 {
+    color: #927889;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.card p {
+    color: #D66B9B;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tasks Section */
+.tasks-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+.tasks-section h2 {
+    color: #B94F81;
+    margin-bottom: 20px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #F0C5D8;
+    border-radius: 10px;
+    outline: none;
+}
+
+.task-input button {
+    background-color: #D66B9B;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.task-input button:hover {
+    background-color: #B94F81;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#taskList li {
+    background-color: #FFF5F8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background-color: #E88BAA;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.task-actions button {
+    border: none;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.complete-btn {
+    background-color: #DDF3E5;
+    color: #39865A;
+}
+
+.edit-btn {
+    background-color: #EEE5FA;
+    color: #8962B0;
+}
+
+.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.completed {
+    background-color: #EAF5ED !important;
+}
+
+/* Subjects Section */
+
+.subjects-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+
+.subjects-section h2 {
+    color: #B94F81;
+    margin-bottom: 20px;
+}
+
+.subject-input {
+    display: flex;
+    gap: 10px;
+}
+
+.subject-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #F0C5D8;
+    border-radius: 10px;
+    outline: none;
+}
+
+.subject-input button {
+    background-color: #D66B9B;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.subjects-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.subject-card {
+    background-color: #FFF0F5;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subject-card button {
+    background-color: #E88BAA;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .subjects-list {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-input {
+        flex-direction: column;
+    }
+}
+
+/* Study Schedule */
+
+.schedule-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+
+.schedule-section h2 {
+    color: #B94F81;
+    margin-bottom: 20px;
+}
+
+.schedule-input {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 10px;
+}
+
+.schedule-input input,
+.schedule-input select {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #F0C5D8;
+    border-radius: 10px;
+    outline: none;
+    background-color: white;
+}
+
+.schedule-input button {
+    background-color: #D66B9B;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.schedule-item {
+    background-color: #FFF0F5;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.schedule-item button {
+    background-color: #E88BAA;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .schedule-input {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Progress Section */
+
+.progress-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+
+.progress-section h2 {
+    color: #B94F81;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background-color: #FCE4EF;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background-color: #D66B9B;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#progressText {
+    margin-top: 12px;
+    color: #B94F81;
+    font-weight: bold;
+}
+
+/* =========================
+   Celebration Animation
+========================= */
+
+.celebration-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 235, 243, 0.88);
+    backdrop-filter: blur(7px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn 0.4s ease;
+}
+
+.celebration-box {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 28px;
+    text-align: center;
+    width: min(90%, 380px);
+    box-shadow: 0 15px 50px rgba(214, 107, 155, 0.25);
+    animation: flowerPop 0.7s cubic-bezier(.17,.89,.32,1.5);
+    position: relative;
+    z-index: 2;
+}
+
+.celebration-flower {
+    font-size: 90px;
+    display: block;
+    animation: flowerBounce 1s ease infinite alternate;
+}
+
+.celebration-box h2 {
+    color: #B94F81;
+    margin: 15px 0 10px;
+}
+
+.celebration-box p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.celebration-box button {
+    background: #D66B9B;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.celebration-box button:hover {
+    background: #B94F81;
+    transform: scale(1.05);
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    z-index: 10000;
+    pointer-events: none;
+    animation: confettiFall 3s linear forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes flowerPop {
+    0% { transform: scale(0) rotate(-20deg); }
+    70% { transform: scale(1.12) rotate(5deg); }
+    100% { transform: scale(1) rotate(0); }
+}
+
+@keyframes flowerBounce {
+    from { transform: scale(0.9) rotate(-8deg); }
+    to { transform: scale(1.12) rotate(8deg); }
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
