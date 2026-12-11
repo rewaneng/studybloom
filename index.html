@@ -16,110 +16,121 @@
         <p>Your little space to organize your studies</p>
     </header>
 
-<section class="tasks-section">
+    <section class="tasks-section">
 
-    <h2>My Study Tasks 🌷</h2>
+        <h2>My Study Tasks 🌷</h2>
 
-    <div class="task-input">
-        <input 
-            type="text" 
-            id="taskInput" 
-            placeholder="Write your study task..."
-        >
+        <div class="task-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Write your study task..."
+            >
 
-        <button id="addTaskBtn">Add Task +</button>
-    </div>
+            <input type="date" id="taskDueInput" title="Due date (optional)">
 
-    <ul id="taskList"></ul>
+            <button id="addTaskBtn">Add Task +</button>
+        </div>
 
-</section>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
 
+        <ul id="taskList"></ul>
 
-<section class="subjects-section">
-
-    <h2>My Subjects 📚</h2>
-
-    <div class="subject-input">
-        <input
-            type="text"
-            id="subjectInput"
-            placeholder="Enter subject name..."
-        >
-
-        <button id="addSubjectBtn">Add Subject +</button>
-    </div>
-
-    <div id="subjectsList" class="subjects-list"></div>
-
-</section>
+    </section>
 
 
-<section class="schedule-section">
+    <section class="subjects-section">
 
-    <h2>My Study Schedule 📅</h2>
+        <h2>My Subjects 📚</h2>
 
-    <div class="schedule-input">
+        <div class="subject-input">
+            <input
+                type="text"
+                id="subjectInput"
+                placeholder="Enter subject name..."
+            >
 
-        <select id="scheduleSubject">
-            <option value="">Choose Subject</option>
-        </select>
+            <button id="addSubjectBtn">Add Subject +</button>
+        </div>
 
-        <select id="scheduleDay">
-            <option value="">Choose Day</option>
-            <option>Saturday</option>
-            <option>Sunday</option>
-            <option>Monday</option>
-            <option>Tuesday</option>
-            <option>Wednesday</option>
-            <option>Thursday</option>
-            <option>Friday</option>
-        </select>
+        <div id="subjectsList" class="subjects-list"></div>
 
-        <input type="time" id="scheduleTime">
-
-        <button id="addScheduleBtn">Add Schedule +</button>
-
-    </div>
-
-    <div id="scheduleList"></div>
-
-<section class="welcome">
-    <h2 id="welcomeMessage">Hello, Student! 💗</h2>
-    <p>Ready to make today productive?</p>
-</section>
+    </section>
 
 
-<section class="dashboard">
+    <section class="schedule-section">
 
-    <div class="card">
-        <h3>My Subjects 📚</h3>
-        <p id="totalSubjects">0</p>
-    </div>
+        <h2>My Study Schedule 📅</h2>
 
-    <div class="card">
-        <h3>Pending Tasks 📝</h3>
-        <p id="pendingTasks">0</p>
-    </div>
+        <div class="schedule-input">
 
-    <div class="card">
-        <h3>Completed Tasks 🌸</h3>
-        <p id="completedTasks">0</p>
-    </div>
+            <select id="scheduleSubject">
+                <option value="">Choose Subject</option>
+            </select>
 
-</section>
+            <select id="scheduleDay">
+                <option value="">Choose Day</option>
+                <option>Saturday</option>
+                <option>Sunday</option>
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+                <option>Friday</option>
+            </select>
 
-<section class="progress-section">
+            <input type="time" id="scheduleTime">
 
-    <h2>My Progress 💗</h2>
+            <button id="addScheduleBtn">Add Schedule +</button>
 
-    <div class="progress-bar">
-        <div id="progressFill"></div>
-    </div>
+        </div>
 
-    <p id="progressText">0% Completed</p>
+        <div id="scheduleList"></div>
 
-</section>
+    </section>
 
+
+    <main>
+
+        <section class="welcome">
+            <h2 id="welcomeMessage">Hello, Student! 💗</h2>
+            <p>Ready to make today productive?</p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>My Subjects 📚</h3>
+                <p id="totalSubjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks 📝</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks 🌸</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <h2>My Progress 💗</h2>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="progressText">0% Completed</p>
+
+        </section>
 
     </main>
 
